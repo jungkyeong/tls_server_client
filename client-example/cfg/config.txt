@@ -1,0 +1,5 @@
+{
+    cert_root : "CERT/certificate.pem"
+    key_root : "CERT/private_key.pem"
+    port : "1234"
+}
